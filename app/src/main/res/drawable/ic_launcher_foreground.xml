@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Adaptive icon safe zone is the center 66dp circle; keep content inside ~22..86 -->
+
+    <!-- Speech bubble body with tail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,32
+                          h44
+                          a7,7 0 0 1 7,7
+                          v22
+                          a7,7 0 0 1 -7,7
+                          h-28
+                          l-11,11
+                          v-11
+                          h-5
+                          a7,7 0 0 1 -7,-7
+                          v-22
+                          a7,7 0 0 1 7,-7 z" />
+
+    <!-- Exclamation line -->
+    <path
+        android:fillColor="#1E40AF"
+        android:pathData="M51,40
+                          h6
+                          a2,2 0 0 1 2,2
+                          v15
+                          a2,2 0 0 1 -2,2
+                          h-6
+                          a2,2 0 0 1 -2,-2
+                          v-15
+                          a2,2 0 0 1 2,-2 z" />
+
+    <!-- Exclamation dot -->
+    <path
+        android:fillColor="#1E40AF"
+        android:pathData="M54,65
+                          m-3.5,0
+                          a3.5,3.5 0 1 0 7,0
+                          a3.5,3.5 0 1 0 -7,0 z" />
+
+</vector>

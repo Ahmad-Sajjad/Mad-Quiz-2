@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1020203783499",
+    "firebase_url": "https://mad-quiz-23694-default-rtdb.firebaseio.com",
+    "project_id": "mad-quiz-23694",
+    "storage_bucket": "mad-quiz-23694.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020203783499:android:c9226ef5b5f4eab79a44ce",
+        "android_client_info": {
+          "package_name": "com.example.firebase_quiz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1020203783499-oub7rmvlo7lo8ms7aq90eumau73pmd48.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWsvA70PwX6ZnInRKCH7w8xg3z-YFQAK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1020203783499-oub7rmvlo7lo8ms7aq90eumau73pmd48.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Complaint Registration</string>
+    <string name="app_tagline">Voice your concerns, instantly</string>
+
+    <!-- List screen -->
+    <string name="list_title">Complaints</string>
+    <string name="empty_complaints_title">No complaints yet</string>
+    <string name="empty_complaints_subtitle">Tap the button below to register your first complaint.</string>
+    <string name="fab_new_complaint">New Complaint</string>
+
+    <!-- Form screen -->
+    <string name="form_title">Register Complaint</string>
+    <string name="hint_student_name">Student Name</string>
+    <string name="hint_roll_number">Roll Number</string>
+    <string name="hint_complaint_title">Complaint Title</string>
+    <string name="hint_category">Category</string>
+    <string name="hint_priority">Priority</string>
+    <string name="hint_description">Complaint Description</string>
+    <string name="action_submit">Submit Complaint</string>
+    <string name="action_submitting">Submitting…</string>
+    <string name="error_required">This field is required</string>
+    <string name="msg_submit_success">Complaint submitted successfully</string>
+    <string name="msg_submit_failure">Failed to submit: %1$s</string>
+
+    <!-- Detail screen -->
+    <string name="detail_title">Complaint Details</string>
+    <string name="label_title">Title</string>
+    <string name="label_student_name">Student Name</string>
+    <string name="label_roll_number">Roll Number</string>
+    <string name="label_category">Category</string>
+    <string name="label_priority">Priority</string>
+    <string name="label_status">Status</string>
+    <string name="label_description">Description</string>
+    <string name="label_created_at">Created at</string>
+    <string name="label_reported_on">Reported on %1$s</string>
+    <string name="msg_complaint_not_found">Complaint not found</string>
+
+    <!-- Misc -->
+    <string name="content_desc_back">Back</string>
+    <string name="content_desc_priority">Priority indicator</string>
+    <string name="status_pending">Pending</string>
+</resources>
